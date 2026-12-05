@@ -1,0 +1,17 @@
+# SQL Projects
+## Tujuan
+  - Untuk mengetahui performa penjualan dari Thelook.Ecommerce
+  - Memberi Insight bagi user untuk mengambil keputusan yang tepat
+## Dataset
+  - Data Source: TheLook.Ecommerce BigQuery
+
+## Pertanyaan
+  1.Berapa revenue yang didapatkan selama tahun 2025?
+  
+  !Alternative text
+  
+  2.Produk apa yang paling laris selama tahun 2025?
+  
+
+## Key Takeaways
+

@@ -22,12 +22,12 @@ Analisis ini menggunakan dataset publik **`bigquery-public-data.thelook_ecommerc
 1. **Kategori dengan Jumlah Produk Terbanyak (Hasil Soal 3):**  
    Dari 26 kategori pada tabel `products`, jumlah produk paling banyak berada pada **Intimates** (2.363 produk), diikuti **Jeans** (1.999 produk) dan **Tops & Tees** (1.868 produk). Sementara itu, kategori dengan jumlah produk paling sedikit adalah **Clothing Sets** (37 produk) dan **Jumpsuits & Rompers** (162 produk). Data ini membantu tim Product melihat kategori mana yang paling banyak memiliki daftar produk di katalog.
 
-   ![Chart Jumlah Produk per Kategori](total_products by category.png)
+   ![Chart Jumlah Produk per Kategori](assets/total_products%20by%20category.png)
    
 3. **Kontribusi Nilai Penjualan Terbesar per Kategori:**  
    Berdasarkan akumulasi `sale_price` dari gabungan tabel `products` dan `order_items`, **Outerwear & Coats** menjadi penyumbang nilai penjualan terbesar (**$1,280,908.68**), diikuti **Jeans** (**$1,252,910.10**) dan **Sweaters** (**$849,924.19**), sedangkan **Clothing Sets** berada di posisi terendah (**$18,361.97**). Temuan ini memberikan gambaran bagi tim bisnis mengenai kategori mana yang menjadi penggerak utama nilai transaksi sehingga dapat diprioritaskan dalam strategi promosi dan ketersediaan stok.
 
-   ![Chart Total Penjualan per Kategori](total_sales by category.png)
+   ![Chart Total Penjualan per Kategori](assets/total_sales%20by%20category.png)
 
 ## Struktur Repository
 - [Query](thelook_ecommerce_project_1.sql) — Berisi seluruh query SQL untuk Assignment 1 sampai Assignment 5.
